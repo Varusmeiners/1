@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script >
+        let a = 4 ; 
+        switch (a) {
+            case 1 : 
+                console.log ("przelancam do dzialu obslugi reklamacji");
+                
+                break;
+            case 2 :
+                console.log ("hakuje...");
+
+                break;            case 5 :
+                console.log ("hakuje...");
+
+                break;            case 8 :
+                console.log ("hakuje...");
+
+                break;
+            case 3 :
+                alert ("haslo: okoń");
+                break;
+            
+            case 4 :
+                doWork();
+                break; 
+                            case 6 :
+                doWork();
+                break; 
+                            case  7 :
+                doWork();
+                break; 
+                            case 9:
+                doWork();
+                break; 
+
+            default:
+                console.log ("not umplented method");
+                break;
+ 
+        }
+                       function doWork() {
+                    console.log ("provide magic");
+                }
+    </script>
+        <script>
+        let b = 1;
+
+        if (b === 1) {
+            console.log("przelancam do dzialu obslugi reklamacji");
+        } else if (b === 2 || b === 5 || b === 8) {
+            console.log("hakuje...");
+        } else if (b === 3) {
+            alert("haslo: okoń");
+        } else if (b === 4 || b === 6 || b === 7 || b === 9) {
+            doWork();
+
+        } else if (b === 'secretinput') {
+            console.log("secretinput");
+        }
+        else{
+            console.log("not umplented method");
+        }
+
+        function doWork() {
+            console.log("provide magic");
+        }
+    </script>
+
+    
+</body>
+</html>
